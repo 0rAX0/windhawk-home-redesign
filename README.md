@@ -1,5 +1,7 @@
 # Windhawk Home Redesign (prototype)
 
+![The redesigned home page: enabled mods as cards with screenshots, area filters and a search box](docs/home.jpg)
+
 A [Windhawk](https://windhawk.net) mod that replaces the home page of the 2.0 beta:
 
 - **Enabled** mods first, then **Disabled** as a compact list, then **Featured**
