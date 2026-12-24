@@ -13,6 +13,10 @@ A [Windhawk](https://windhawk.net) mod that replaces the home page of the 2.0 be
 
 Groups and multi-select aren't included: use **Classic view**.
 
+## Settings
+
+![The mod's Settings tab with switches for Windows 11 style, Screenshots and Featured mods](docs/settings.webp)
+
 ## Install
 
 Needs Windhawk 2.0 beta. In an administrator PowerShell, from this folder:
